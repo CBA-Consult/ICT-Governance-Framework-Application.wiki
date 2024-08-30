@@ -40,7 +40,7 @@ By following these best practices and leveraging future automation technologies,
 
 What's the most exciting aspect of integrating automation into your governance framework for you? Is it the potential for increased efficiency, enhanced security, or something else? 
 
-Source: Conversation with Copilot, 8/29/2024 
+Source: 
 
 [Focusing on automation governance: PwC](https://www.pwc.com/us/en/services/consulting/library/unlocking-automation-value/governance.html) 
 
